@@ -288,5 +288,15 @@
     "tp": 0.057561,
     "risk_pct": 12.48,
     "size_pct": 16.03
+  },
+  {
+    "system": "Ichimoku TP5",
+    "symbol": "SPACE/USDT",
+    "signal_time_utc": "2026-11-29 16:00:00",
+    "entry_est": 0.005242,
+    "sl": 0.0043505,
+    "tp": 0.0055041,
+    "risk_pct": 17.01,
+    "size_pct": 11.76
   }
 ]
