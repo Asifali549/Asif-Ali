@@ -8,10 +8,10 @@
       "trail": 0.02985367855612485,
       "init_stop": 0.02985367855612485,
       "tp": null,
-      "last_px": 0.05814,
+      "last_px": 0.0431,
       "cost": 33.4229037192873,
-      "bars": 8,
-      "exit_next": false
+      "bars": 9,
+      "exit_next": true
     },
     "VVV/USDT": {
       "qty": 2.1098033996280243,
@@ -20,14 +20,20 @@
       "trail": 17.098306153288455,
       "init_stop": 17.098306153288455,
       "tp": null,
-      "last_px": 24.377,
+      "last_px": 24.99,
       "cost": 55.729561585219244,
-      "bars": 4,
+      "bars": 5,
       "exit_next": false
     }
   },
-  "pending": [],
-  "last_day": "2026-11-30",
+  "pending": [
+    {
+      "symbol": "ELSA/USDT",
+      "signal_day": "2026-12-01",
+      "stop": 0.04996882588595775
+    }
+  ],
+  "last_day": "2026-12-01",
   "history": [
     {
       "day": "2026-10-03",
@@ -264,9 +270,13 @@
     {
       "day": "2026-11-30",
       "equity": 975.69
+    },
+    {
+      "day": "2026-12-01",
+      "equity": 970.07
     }
   ],
-  "last_updated": "2026-12-01T16:19:11.552539+00:00",
+  "last_updated": "2026-12-02T00:25:55.028113+00:00",
   "closed_on": {
     "VVV/USDT": "2026-11-16",
     "AGT/USDT": "2026-11-14",

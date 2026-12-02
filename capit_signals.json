@@ -288,5 +288,15 @@
     "tp": null,
     "risk_pct": 34.85,
     "size_pct": 5.74
+  },
+  {
+    "system": "Volume Capitulation",
+    "symbol": "ELSA/USDT",
+    "signal_time_utc": "2026-12-02 00:00:00",
+    "entry_est": 0.10093,
+    "sl": 0.0499688259,
+    "tp": null,
+    "risk_pct": 50.49,
+    "size_pct": 3.96
   }
 ]
