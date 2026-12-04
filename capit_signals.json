@@ -298,5 +298,15 @@
     "tp": null,
     "risk_pct": 50.49,
     "size_pct": 3.96
+  },
+  {
+    "system": "Volume Capitulation",
+    "symbol": "FIGHT/USDT",
+    "signal_time_utc": "2026-12-04 00:00:00",
+    "entry_est": 0.020227,
+    "sl": 0.0079901105,
+    "tp": null,
+    "risk_pct": 60.5,
+    "size_pct": 3.31
   }
 ]
