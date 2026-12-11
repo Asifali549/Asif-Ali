@@ -138,5 +138,15 @@
     "tp": 0.0831475,
     "risk_pct": 17.22,
     "size_pct": 5.81
+  },
+  {
+    "system": "Ichimoku 4H",
+    "symbol": "CAP/USDT",
+    "signal_time_utc": "2026-12-11 16:00:00",
+    "entry_est": 0.130606,
+    "sl": 0.0946555313,
+    "tp": 0.2384574062,
+    "risk_pct": 27.53,
+    "size_pct": 3.63
   }
 ]
