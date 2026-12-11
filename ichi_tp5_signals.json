@@ -298,5 +298,15 @@
     "tp": 0.0055041,
     "risk_pct": 17.01,
     "size_pct": 11.76
+  },
+  {
+    "system": "Ichimoku TP5",
+    "symbol": "CAP/USDT",
+    "signal_time_utc": "2026-12-11 16:00:00",
+    "entry_est": 0.130606,
+    "sl": 0.10509675,
+    "tp": 0.1371363,
+    "risk_pct": 19.53,
+    "size_pct": 10.24
   }
 ]
