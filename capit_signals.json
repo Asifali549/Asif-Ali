@@ -318,5 +318,15 @@
     "tp": null,
     "risk_pct": 38.67,
     "size_pct": 5.17
+  },
+  {
+    "system": "Volume Capitulation",
+    "symbol": "EDEN/USDT",
+    "signal_time_utc": "2026-12-12 00:00:00",
+    "entry_est": 0.085,
+    "sl": 0.0307353953,
+    "tp": null,
+    "risk_pct": 63.84,
+    "size_pct": 3.13
   }
 ]
