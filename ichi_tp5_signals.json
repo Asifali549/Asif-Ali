@@ -308,5 +308,15 @@
     "tp": 0.1371363,
     "risk_pct": 19.53,
     "size_pct": 10.24
+  },
+  {
+    "system": "Ichimoku TP5",
+    "symbol": "OVR/USDT",
+    "signal_time_utc": "2026-12-13 00:00:00",
+    "entry_est": 0.03861,
+    "sl": 0.03403,
+    "tp": 0.0405405,
+    "risk_pct": 11.86,
+    "size_pct": 16.86
   }
 ]
