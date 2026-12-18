@@ -148,5 +148,15 @@
     "tp": 0.2384574062,
     "risk_pct": 27.53,
     "size_pct": 3.63
+  },
+  {
+    "system": "Ichimoku 4H",
+    "symbol": "VR/USDT",
+    "signal_time_utc": "2026-12-18 12:00:00",
+    "entry_est": 0.001782,
+    "sl": 0.0017333438,
+    "tp": 0.0019279687,
+    "risk_pct": 2.73,
+    "size_pct": 20.0
   }
 ]
