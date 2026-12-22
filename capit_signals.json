@@ -328,5 +328,15 @@
     "tp": null,
     "risk_pct": 63.84,
     "size_pct": 3.13
+  },
+  {
+    "system": "Volume Capitulation",
+    "symbol": "INIT/USDT",
+    "signal_time_utc": "2026-12-22 00:00:00",
+    "entry_est": 0.161383,
+    "sl": -0.0098707634,
+    "tp": null,
+    "risk_pct": 106.12,
+    "size_pct": 1.88
   }
 ]
