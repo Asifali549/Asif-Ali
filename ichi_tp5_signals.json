@@ -348,5 +348,15 @@
     "tp": 0.0018711,
     "risk_pct": 1.89,
     "size_pct": 20.0
+  },
+  {
+    "system": "Ichimoku TP5",
+    "symbol": "STRK/USDT",
+    "signal_time_utc": "2026-12-24 12:00:00",
+    "entry_est": 0.05995,
+    "sl": 0.0456925,
+    "tp": 0.0629475,
+    "risk_pct": 23.78,
+    "size_pct": 8.41
   }
 ]
