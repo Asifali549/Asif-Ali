@@ -158,5 +158,15 @@
     "tp": 0.0019279687,
     "risk_pct": 2.73,
     "size_pct": 20.0
+  },
+  {
+    "system": "Ichimoku 4H",
+    "symbol": "STRK/USDT",
+    "signal_time_utc": "2026-12-24 12:00:00",
+    "entry_est": 0.05995,
+    "sl": 0.0400534375,
+    "tp": 0.1196396875,
+    "risk_pct": 33.19,
+    "size_pct": 3.01
   }
 ]
