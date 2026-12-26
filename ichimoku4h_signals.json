@@ -168,5 +168,15 @@
     "tp": 0.1196396875,
     "risk_pct": 33.19,
     "size_pct": 3.01
+  },
+  {
+    "system": "Ichimoku 4H",
+    "symbol": "USELESS/USDT",
+    "signal_time_utc": "2026-12-26 00:00:00",
+    "entry_est": 0.12844,
+    "sl": 0.0932921875,
+    "tp": 0.2338834375,
+    "risk_pct": 27.37,
+    "size_pct": 3.65
   }
 ]
