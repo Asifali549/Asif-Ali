@@ -378,5 +378,15 @@
     "tp": 0.16548,
     "risk_pct": 11.15,
     "size_pct": 17.93
+  },
+  {
+    "system": "Ichimoku TP5",
+    "symbol": "9BIT/USDT",
+    "signal_time_utc": "2026-12-28 08:00:00",
+    "entry_est": 0.084289,
+    "sl": 0.08159775,
+    "tp": 0.08850345,
+    "risk_pct": 3.19,
+    "size_pct": 20.0
   }
 ]
