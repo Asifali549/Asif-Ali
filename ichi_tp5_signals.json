@@ -388,5 +388,15 @@
     "tp": 0.08850345,
     "risk_pct": 3.19,
     "size_pct": 20.0
+  },
+  {
+    "system": "Ichimoku TP5",
+    "symbol": "ALGO/USDT",
+    "signal_time_utc": "2026-12-29 20:00:00",
+    "entry_est": 0.1127,
+    "sl": 0.099725,
+    "tp": 0.118335,
+    "risk_pct": 11.51,
+    "size_pct": 17.37
   }
 ]
